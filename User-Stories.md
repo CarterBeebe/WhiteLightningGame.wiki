@@ -7,7 +7,7 @@ First Bi-Weekly Development Cycle
 
 * US1:3 "After start game is selected User moves one step left using the 'A' key." assigned to **Carter Beebe**
 
-* US1:4 "After start game is selected User Jumps character height using 'Space Bar' key." assigned to **Carter Beebe**
+* US1:4 "After start game is selected User Jumps character height using 'W' key." assigned to **Carter Beebe**
 
 * US1:5 "After start game is selected User aims with arrow keys. Direction respectively." assigned to **Marcus Hershberger**
 
