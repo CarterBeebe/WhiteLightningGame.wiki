@@ -13,7 +13,7 @@ First Bi-Weekly Development Cycle
 
 * US1:6 "After start game is selected User picks up weapons/items with the 'E' key." assigned to **Marcus Hershberger**
 
-* US1:7 "After start game is selected User deploys projectiles with the 'Shift' key." assigned to **Marcus Hershberger**
+* US1:7 "After start game is selected User deploys projectiles with the 'Space Bar' key." assigned to **Marcus Hershberger**
 
 * US1:8 "After start game is selected Usbackgroundew background level/level itself." assigned to **Chris Myers**
 
