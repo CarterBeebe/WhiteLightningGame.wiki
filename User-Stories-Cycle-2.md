@@ -15,6 +15,3 @@
 
 * US2:6 Main Menu->Settings: When the User selects the 'volume' button they can choose to mute the background music.
 **Cynthia**
-
-* US2:7 Main Menu->Settings: When the User selects the 'how to play' button, controller keys pop up.
-**Cynthia**
