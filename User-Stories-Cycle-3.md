@@ -1,1 +1,1 @@
-US3:1 When PLayers Health hits zero (empty health bar is shown) User will see a death animation. **Chris**
+US3:1 When PLayers Health bar is empty user will see a death animation of the Main character. **Chris**
