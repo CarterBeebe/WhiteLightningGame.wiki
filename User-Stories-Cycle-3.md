@@ -1,2 +1,5 @@
 * US3:1 When PLayers Health bar is empty user will see a death animation of the Main character. **Chris**
 * US3:2 When the player does enough damage to the AI the AI will "be vanquished" by dissapearing. **Carter**
+* US3:3 Main Menu: Upon opening the game an animated background will automatically play until the user selects the "play", "exit" or "settings" button. If the user returns to the Main Menu home screen the animation will not play again. **Cynthia**
+* US3:3 Main Menu > settings: When the user selects the "how to play button" a how to play instruction sheet will pop up. **Cynthia**
+
