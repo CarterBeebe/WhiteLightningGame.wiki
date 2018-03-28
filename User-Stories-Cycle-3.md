@@ -1,4 +1,4 @@
-* US3:1 When PLayer's Health bar is empty user will see a death animation of the Main character. **Chris**
+* US3:1 When PLayer's Health bar is empty user will see a death animation for the Main character. **Chris**
 * US3:2 Either by shooting more than the enemy NPC or dodging and shooting the enemy NPC, when the player does the appropriate amount of damage to the enemy NPC the enemy NPC will die by disappearing. **Carter**
 * US3:3 The player can see and pick up (by moving the character over the space occupied by the health item) a health item that will restore up to 30% of total health, depending how much has been lost (character can only have a maximum of 100% health). **Marcus**
 * US3:4 Main Menu > Settings: When the user selects the "how to play button" a how to play help guide will appear. The user can select the "go back" button to return to the settings menu. **Cynthia**
