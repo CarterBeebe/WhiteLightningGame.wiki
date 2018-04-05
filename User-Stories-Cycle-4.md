@@ -1,0 +1,1 @@
+* US4:1 "When user enters the area where the NPC is located, the user will see the NPC running back and forth. The NPC will run back and forth until the user moves close enough and then the NPC will move toward the user." Assigned to **Carter**
