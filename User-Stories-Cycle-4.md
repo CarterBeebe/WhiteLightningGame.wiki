@@ -3,3 +3,6 @@
 * US4:2 "Main menu: When the user opens the program background music plays and can be muted using 'mute' button." Assigned to **Cynthia**
 
 * US4:3 "The user can move to a spot, shown by a blue platform on the ground, at the end of the level (far right) to complete the tutorial level." Assigned to: **Marcus**
+
+* US4:4 "User will see an end game screen when the main character dies."  Assigned to: **Chris**
+
