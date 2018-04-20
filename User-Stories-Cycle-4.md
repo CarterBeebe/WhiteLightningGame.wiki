@@ -6,3 +6,7 @@
 
 * US4:4 "User will see an end game screen when the main character dies."  Assigned to: **Chris**
 
+
+
+user story 4:1 should have been : "Once the user controlled character enters the area to the right of the start spot they will see the enemy NPC moving left and right and the enemy NPC will shoot at the user."
+
